@@ -1,0 +1,13 @@
+Rally Court One  ·  Outdoor materials
+
+CC0 1.0 Universal / https://creativecommons.org/publicdomain/zero/1.0/
+Poly Haven asset license / https://polyhaven.com/license
+
+Sunny Vondelpark, Greg Zaal. Sky panorama at 6144 × 3072.
+https://polyhaven.com/a/sunny_vondelpark
+
+Rubberized Track, Charlotte Baglioni. Diffuse and normal maps at 1024 × 1024.
+https://polyhaven.com/a/rubberized_track
+
+Only the 3D scene's sky and rubber surface textures are sourced here.
+Court, lighting, markings, equipment, fixtures and gameplay are specific to this project.

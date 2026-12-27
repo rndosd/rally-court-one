@@ -1,0 +1,20 @@
+name: "플레이 아이디어 · Gameplay idea"
+description: "한 랠리에서 바꾸고 싶은 조작이나 동작을 알려 주세요. Korean and English welcome."
+body:
+  - type: textarea
+    id: moment
+    attributes:
+      label: "어떤 장면이었나요? · What happened?"
+      placeholder: "예를 들어 뒤로 이동하다 콕이 머리 위를 지나면 어디서 멈춰야 할지 모르겠어요."
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: "어떻게 바뀌면 좋을까요? · What would you change?"
+      placeholder: "실제 배드민턴 경험이나 다른 조작 방식도 환영해요."
+  - type: input
+    id: setup
+    attributes:
+      label: "기기와 경기 설정 · Device and mode"
+      placeholder: "휴대폰 가로, 입문 단식, 직접 이동"

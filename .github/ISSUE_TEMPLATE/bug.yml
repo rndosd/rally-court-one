@@ -1,0 +1,24 @@
+name: "오류 제보 · Bug report"
+description: "잘못된 타점, 입력 누락, 실행 문제 등을 재현할 수 있게 알려 주세요."
+body:
+  - type: input
+    id: setup
+    attributes:
+      label: "기기와 버전 · Device and version"
+      placeholder: "운영체제, 브라우저 또는 Godot 버전, 화면 크기"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "재현 순서 · Steps to reproduce"
+      placeholder: "모드, 난이도, 입력 순서, 발생 빈도를 적어 주세요."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: "기대한 동작과 실제 결과 · Expected and observed behavior"
+      description: "영상이나 로그를 올릴 때 개인정보와 비밀값은 지워 주세요."
+    validations:
+      required: true
